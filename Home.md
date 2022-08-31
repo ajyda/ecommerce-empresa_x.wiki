@@ -6,4 +6,4 @@ Welcome to the ecommerce-empresa_x wiki!
 
 ## Seção de funcionalidades
 
-[Bug2](google.com)
+[Checkout carrino](google.com)
