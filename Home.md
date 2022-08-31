@@ -2,8 +2,8 @@ Welcome to the ecommerce-empresa_x wiki!
 
 ## Seção de bugs conhecidos.
 
-[Bug1](google.com)
+[Bug1](https://www.google.com/)
 
 ## Seção de funcionalidades
 
-[Checkout carrinho](google.com)
+[Checkout carrinho](https://www.google.com/)
